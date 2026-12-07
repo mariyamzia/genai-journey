@@ -1,0 +1,26 @@
+Day 1: workshop setup
+Done: Python, VS Code, Git, GitHub account
+Built: hello.py + 2 commits
+Stuck on: 
+What happened	
+1. Created genai-journey in the wrong place
+-Why I got stuck
+	Opening Windows PowerShell directly starts in C:\Users\New Laptop City, not inside Documents. Running mkdir twice there also threw a "duplicate exists" error.	
+    Always check pwd first before creating folders, or open the terminal directly inside VS Code (Ctrl + ~).
+2. python-day-1 folder didn't show up on GitHub
+-Why I got stuck
+	You ran git init inside python-day-1 instead of the outer genai-journey folder, so Git treated python-day-1 as the root and uploaded only its files.
+-How to avoid it next time    	
+    Keep one .git folder in the main genai-journey folder and run all git add, commit, and push commands from there.
+3. DirectoryNotFoundException with New-Item notes/day-1.txt
+-Why I got stuck
+	PowerShell refuses to create a file inside a folder (notes) that doesn't exist yet unless you explicitly allow it.	
+-How to avoid it next time
+    Create the folder first with mkdir notes, or add -Force (New-Item notes/day-1.txt -Force) to create both at once.
+4. Confusion over New-Item vs. mkdir
+-Why I got stuck
+	Using New-Item without flags creates a file, whereas mkdir creates a folder.
+-How to avoid it next time    
+    Use mkdir for folders and New-Item for files so you never mix them up.
+
+Question for tomorrow:
