@@ -10,7 +10,7 @@ Welcome to my **GenAI Journey** repository! This space serves as a complete arch
 
 | Folder | Focus Topics | Status |
 | :--- | :--- | :--- |
-| **[python-day-1](https://github.com/mariyamzia/genai-journey/tree/main/python-day-1))** | Environment setup, VS Code, terminal basics, and first Python scripts | ✅ Completed |
+| **[python-day-1](https://github.com/mariyamzia/genai-journey/tree/main/python-day-1)** | Environment setup, VS Code, terminal basics, and first Python scripts | ✅ Completed |
 | **[python-day-2](https://github.com/mariyamzia/genai-journey/tree/main/python-day-2)** | Variables, data types, type casting, user input, arithmetic operators, and string formatting | ✅ Completed |
 | **python-day-3**  🔄 Up Next |
 
